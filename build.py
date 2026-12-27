@@ -9,7 +9,7 @@ public=root/'public'
 assets=public/'assets'
 for folder in [assets,public/'contact',public/'rates',exports]:
     folder.mkdir(parents=True,exist_ok=True)
-for filename in ['coastmark-logo.svg','coastmark-icon.svg','TrajanPro-Regular.woff','DMSans-Regular.woff','DMSans-Medium.woff']:
+for filename in ['coastmark-logo.svg','coastmark-icon.svg','coastmark-emblem.svg','TrajanPro-Regular.woff','DMSans-Regular.woff','DMSans-Medium.woff']:
     if not (assets/filename).is_file():
         raise FileNotFoundError('Missing supplied brand asset: '+filename)
 
@@ -65,10 +65,14 @@ def build_contact(standalone):
         svg=(assets/'coastmark-logo.svg').read_text();inner=svg[svg.index('>')+1:svg.rindex('</svg>')]
         symbol='<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="contact-brand-logo" viewBox="0 0 564 135">'+inner+'</symbol></defs></svg>'
         logo='<svg class="brand-logo" viewBox="0 0 564 135" role="img" aria-label="Coastmark Packaging original icon and wordmark"><use href="#contact-brand-logo"/></svg>'
+        emblem=(assets/'coastmark-emblem.svg').read_text();emblem_inner=emblem[emblem.index('>')+1:emblem.rindex('</svg>')]
+        symbol+='<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="contact-location-emblem" viewBox="0 0 346 346">'+emblem_inner+'</symbol></defs></svg>'
+        html=html.replace('__EMBLEM__','<svg class="emblem-art" viewBox="0 0 346 346" role="img" aria-label="Coastmark Packaging circular emblem"><use href="#contact-location-emblem"/></svg>')
         html=html.replace('__SYMBOL__',symbol).replace('__LOGO__',logo).replace('href="coastmark.vcf"','href="data:text/vcard;charset=utf-8,'+quote(vcard,safe='')+'"')
         html=html.replace('href="../rates/"','href="Coastmark_Digital_Rate_Card.html"')
         html=re.sub(r'<link rel="icon"[^>]*>','',html)
     else:
+        html=html.replace('__EMBLEM__','<img class="emblem-art" src="../assets/coastmark-emblem.svg" width="116" height="116" alt="Coastmark Packaging circular emblem">')
         html=html.replace('__SYMBOL__','').replace('__LOGO__','<img class="brand-logo" src="../assets/coastmark-logo.svg" width="300" height="72" alt="Coastmark Packaging original icon and wordmark">')
     assert not re.search(r'__[A-Z]+__',html)
     return html

@@ -9,7 +9,11 @@ Two separate pages in one GitHub repository and one Cloudflare Pages project.
 
 The site root opens the contact page. Each card links to the other. You can update the pages without changing the printed QR codes as long as the production domain and these routes stay the same.
 
-No production URL has been assigned or published yet. Generate the two final QR codes after the Cloudflare production URL is confirmed. Use the stable production domain, not a preview/commit URL.
+Production contact page: https://coastmark-cards.pages.dev/contact/
+
+Production rate card: https://coastmark-cards.pages.dev/rates/
+
+The `print` folder contains separate, scan-verified SVG QR codes for these exact permanent URLs. Each QR has a four-module white quiet zone and black vector modules. Keep the full square when placing it in artwork. The codes remain valid when page content or pricing changes at the same URLs.
 
 ## Included
 
@@ -40,7 +44,7 @@ Official references:
 - https://developers.cloudflare.com/pages/configuration/build-configuration/
 - https://developers.cloudflare.com/pages/configuration/git-integration/
 
-The creator has not connected a GitHub account, created a remote repository, or published this package to Cloudflare.
+The project is now published on Cloudflare Pages at coastmark-cards.pages.dev. Keep the same project domain and routes when deploying updates.
 
 ## Preview locally
 
@@ -90,3 +94,9 @@ The catalogue is static. An authenticated pricing administration backend has not
 
 The vCard is available at `/contact/coastmark.vcf`. Mobile devices handle contact downloads according to their browser and contacts app. The share dialog copies the current production page URL automatically after deployment.
 
+
+## Latest contact-card refinement
+
+The header logo is centred. The location section uses the full circular Coastmark emblem from page 1 of the supplied logo PDF. Call, chat and email actions are aligned closer to their corresponding details. Both the standalone HTML and the hosted page include these changes.
+
+To update an existing checkout, copy the project contents over it, including the new `public/assets/coastmark-emblem.svg` and `print` folder, then commit and push the changes.
