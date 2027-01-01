@@ -95,13 +95,8 @@ The catalogue is static. An authenticated pricing administration backend has not
 The vCard is available at `/contact/coastmark.vcf`. Mobile devices handle contact downloads according to their browser and contacts app. The share dialog copies the current production page URL automatically after deployment.
 
 
-## Latest contact-card refinement
+## Contact page layout
 
-The header logo is centred. The location section uses the full circular Coastmark emblem from page 1 of the supplied logo PDF. Call, chat and email actions are aligned closer to their corresponding details. Both the standalone HTML and the hosted page include these changes.
+The contact page uses a centred composition with two equal website and Instagram links, followed by four equal contact cells for the two phone numbers, WhatsApp and email. The location panel groups the circular emblem closely with the address and provides equal-width Google Maps and copy-address actions. Supplied Trajan Pro, DM Sans and vector artwork remain in use. The rate-card promotion is absent from the contact page; both permanent QR destinations are unchanged.
 
-To update an existing checkout, copy the project contents over it, including the new `public/assets/coastmark-emblem.svg` and `print` folder, then commit and push the changes.
-
-
-## Contact layout update
-
-Contact actions use a flexible detail column with one consistently aligned action column. The location emblem keeps its square proportions and sits centred beside the address. The rate-card promotion has been removed from the contact page. Both permanent QR destinations are unchanged.
+The layout was reviewed in browser frames at 320, 375 and 450 px widths. Contact cells remain equal in size, brand assets load and there is no horizontal overflow. Share-dialog opening and closing were checked. These are simulated viewport checks, not physical-device tests.
