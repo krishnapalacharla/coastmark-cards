@@ -100,3 +100,10 @@ The vCard is available at `/contact/coastmark.vcf`. Mobile devices handle contac
 The contact page uses a centred composition with two equal website and Instagram links, followed by four equal contact cells for the two phone numbers, WhatsApp and email. The location panel groups the circular emblem closely with the address and provides equal-width Google Maps and copy-address actions. Supplied Trajan Pro, DM Sans and vector artwork remain in use. The rate-card promotion is absent from the contact page; both permanent QR destinations are unchanged.
 
 The layout was reviewed in browser frames at 320, 375 and 450 px widths. Contact cells remain equal in size, brand assets load and there is no horizontal overflow. Share-dialog opening and closing were checked. These are simulated viewport checks, not physical-device tests.
+
+
+## Customer price data and ordering
+
+Both rate JSON files contain customer selling prices. Keep vendor costs separately in the private vendor-cost source; do not apply margins again to this generated selling-price list. Regenerate selling prices from vendor costs when purchase prices change, then run `python build.py`. The builder synchronises the embedded initial rates with the JSON data so loading and fallback states show the same customer prices. Unpriced specifications stay on enquiry.
+
+Within each active category/GSM/finish/search selection, sizes are ordered by their lowest available visible unit price. Cards list finishes from low to high; comparison columns use each finish's starting price while retaining consistent column labels. Unpriced options sort last, and GSM choices run from low to high. Quotes use the same selling-price data.

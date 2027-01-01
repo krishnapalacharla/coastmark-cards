@@ -80,8 +80,12 @@ def build_contact(standalone):
 (public/'contact/index.html').write_text(build_contact(False))
 (exports/'Coastmark_Contact_Card.html').write_text(build_contact(True))
 
-# Preserve the approved rate-card markup and use shared, local assets.
-(public/'rates/index.html').write_text((root/'src/rates.html').read_text())
+# Always keep the embedded initial list in sync with customer selling prices.
+rates_json=(root/'data/coastmark-rates.json').read_text()
+rates_html=(root/'src/rates.html').read_text()
+rates_html,count=re.subn(r'(<script id="initial-rates" type="application/json">)[\s\S]*?(</script>)',lambda m:m.group(1)+rates_json+m.group(2),rates_html)
+assert count==1,'Expected exactly one embedded initial price list'
+(public/'rates/index.html').write_text(rates_html)
 shutil.copyfile(root/'data/coastmark-rates.json',public/'rates/coastmark-rates.json')
 (public/'index.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=contact/"><title>Coastmark Packaging</title><p><a href="contact/">Contact Coastmark</a> · <a href="rates/">View the rate card</a></p></html>')
 (public/'404.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found · Coastmark</title><style>body{max-width:600px;margin:15vh auto;padding:24px;background:#fbf8f0;color:#302d28;font:18px/1.6 Arial,sans-serif}a{color:#92513b}</style><h1>Let’s get you to the right place.</h1><p><a href="/contact/">Contact Coastmark</a> · <a href="/rates/">View the rate card</a></p></html>')

@@ -3,7 +3,7 @@
     "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Multi colour · Laminated",
-    "price": 4.13,
+    "price": 4.7,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -12,7 +12,7 @@
     "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Single colour · Laminated",
-    "price": 3.84,
+    "price": 4.3,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -21,7 +21,7 @@
     "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 2.52,
+    "price": 2.8,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -30,7 +30,7 @@
     "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Single colour · Unlaminated",
-    "price": 2.22,
+    "price": 2.45,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -39,7 +39,7 @@
     "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 4.13,
+    "price": 4.7,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -48,7 +48,7 @@
     "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Single colour · Laminated",
-    "price": 3.84,
+    "price": 4.3,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -57,7 +57,7 @@
     "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 2.52,
+    "price": 2.8,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -66,7 +66,7 @@
     "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 2.22,
+    "price": 2.45,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -75,7 +75,7 @@
     "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 5.29,
+    "price": 6.05,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -84,7 +84,7 @@
     "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Single colour · Laminated",
-    "price": 5.0,
+    "price": 5.6,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -93,7 +93,7 @@
     "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 3.18,
+    "price": 3.55,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -102,7 +102,7 @@
     "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 2.89,
+    "price": 3.15,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -111,7 +111,7 @@
     "category": "Duplex White",
     "size": "7×4×5",
     "variant": "Multi colour · Laminated",
-    "price": 8.46,
+    "price": 9.65,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -120,7 +120,7 @@
     "category": "Duplex White",
     "size": "7×4×5",
     "variant": "Single colour · Laminated",
-    "price": 8.17,
+    "price": 9.1,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -129,7 +129,7 @@
     "category": "Duplex White",
     "size": "7×4×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 4.37,
+    "price": 4.9,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -138,7 +138,7 @@
     "category": "Duplex White",
     "size": "7×4×5",
     "variant": "Single colour · Unlaminated",
-    "price": 4.07,
+    "price": 4.45,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
@@ -147,512 +147,8 @@
     "category": "Duplex White",
     "size": "7×7×5",
     "variant": "Multi colour · Laminated",
-    "price": 10.01,
+    "price": 11.4,
     "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×7×5",
-    "variant": "Single colour · Laminated",
-    "price": 9.71,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×7×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 5.46,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×7×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 5.17,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "8×8×5",
-    "variant": "Multi colour · Laminated",
-    "price": 12.72,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "8×8×5",
-    "variant": "Single colour · Laminated",
-    "price": 12.24,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "8×8×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 6.81,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "8×8×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 6.33,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "10×10×5",
-    "variant": "Multi colour · Laminated",
-    "price": 14.0,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "10×10×5",
-    "variant": "Single colour · Laminated",
-    "price": 13.34,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "10×10×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 7.63,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "10×10×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 6.97,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×3×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.32,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×3×3",
-    "variant": "Single colour · Laminated",
-    "price": 4.03,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×3×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.71,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×3×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.42,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×4×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.32,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 4.03,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.71,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.42,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "6×4×3",
-    "variant": "Multi colour · Laminated",
-    "price": 5.55,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "6×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 5.26,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "6×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 3.44,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "6×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 3.14,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×4×5",
-    "variant": "Multi colour · Laminated",
-    "price": 8.85,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×4×5",
-    "variant": "Single colour · Laminated",
-    "price": 8.56,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×4×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 4.76,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×4×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 4.47,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×7×5",
-    "variant": "Multi colour · Laminated",
-    "price": 10.55,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×7×5",
-    "variant": "Single colour · Laminated",
-    "price": 10.26,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×7×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 6.0,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×7×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 5.71,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "8×8×5",
-    "variant": "Multi colour · Laminated",
-    "price": 13.42,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "8×8×5",
-    "variant": "Single colour · Laminated",
-    "price": 12.94,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "8×8×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 7.51,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "8×8×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 7.03,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "10×10×5",
-    "variant": "Multi colour · Laminated",
-    "price": 14.79,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "10×10×5",
-    "variant": "Single colour · Laminated",
-    "price": 14.13,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "10×10×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 8.42,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "10×10×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 7.76,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×3×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.52,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×3×3",
-    "variant": "Single colour · Laminated",
-    "price": 4.22,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×3×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.9,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×3×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.61,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×4×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.52,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 4.22,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.9,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "4×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.61,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "6×4×3",
-    "variant": "Multi colour · Laminated",
-    "price": 5.81,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "6×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 5.52,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "6×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 3.7,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "6×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 3.4,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×4×5",
-    "variant": "Multi colour · Laminated",
-    "price": 9.25,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×4×5",
-    "variant": "Single colour · Laminated",
-    "price": 8.96,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×4×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 5.16,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×4×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 4.86,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex White",
-    "size": "7×7×5",
-    "variant": "Multi colour · Laminated",
-    "price": 11.1,
-    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
@@ -661,7 +157,7 @@
     "size": "7×7×5",
     "variant": "Single colour · Laminated",
     "price": 10.8,
-    "gsm": 280,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -669,8 +165,8 @@
     "category": "Duplex White",
     "size": "7×7×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 6.55,
-    "gsm": 280,
+    "price": 6.1,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -678,8 +174,8 @@
     "category": "Duplex White",
     "size": "7×7×5",
     "variant": "Single colour · Unlaminated",
-    "price": 6.26,
-    "gsm": 280,
+    "price": 5.65,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -687,8 +183,8 @@
     "category": "Duplex White",
     "size": "8×8×5",
     "variant": "Multi colour · Laminated",
-    "price": 14.12,
-    "gsm": 280,
+    "price": 14.5,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -696,8 +192,8 @@
     "category": "Duplex White",
     "size": "8×8×5",
     "variant": "Single colour · Laminated",
-    "price": 13.65,
-    "gsm": 280,
+    "price": 13.6,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -705,8 +201,8 @@
     "category": "Duplex White",
     "size": "8×8×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 8.21,
-    "gsm": 280,
+    "price": 7.6,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -714,8 +210,8 @@
     "category": "Duplex White",
     "size": "8×8×5",
     "variant": "Single colour · Unlaminated",
-    "price": 7.73,
-    "gsm": 280,
+    "price": 6.9,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -723,8 +219,8 @@
     "category": "Duplex White",
     "size": "10×10×5",
     "variant": "Multi colour · Laminated",
-    "price": 15.58,
-    "gsm": 280,
+    "price": 15.95,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -732,8 +228,8 @@
     "category": "Duplex White",
     "size": "10×10×5",
     "variant": "Single colour · Laminated",
-    "price": 14.92,
-    "gsm": 280,
+    "price": 14.85,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -741,8 +237,8 @@
     "category": "Duplex White",
     "size": "10×10×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 9.21,
-    "gsm": 280,
+    "price": 8.5,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -750,8 +246,8 @@
     "category": "Duplex White",
     "size": "10×10×5",
     "variant": "Single colour · Unlaminated",
-    "price": 8.55,
-    "gsm": 280,
+    "price": 7.6,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -759,8 +255,8 @@
     "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Multi colour · Laminated",
-    "price": 4.65,
-    "gsm": 300,
+    "price": 4.95,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -768,8 +264,8 @@
     "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Single colour · Laminated",
-    "price": 4.35,
-    "gsm": 300,
+    "price": 4.5,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -777,8 +273,8 @@
     "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 3.03,
-    "gsm": 300,
+    "price": 3.05,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -786,8 +282,8 @@
     "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Single colour · Unlaminated",
-    "price": 2.74,
-    "gsm": 300,
+    "price": 2.65,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -795,8 +291,8 @@
     "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 4.65,
-    "gsm": 300,
+    "price": 4.95,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -804,8 +300,8 @@
     "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Single colour · Laminated",
-    "price": 4.35,
-    "gsm": 300,
+    "price": 4.5,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -813,8 +309,8 @@
     "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 3.03,
-    "gsm": 300,
+    "price": 3.05,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -822,8 +318,8 @@
     "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 2.74,
-    "gsm": 300,
+    "price": 2.65,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -831,8 +327,8 @@
     "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 5.98,
-    "gsm": 300,
+    "price": 6.35,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -840,8 +336,8 @@
     "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Single colour · Laminated",
-    "price": 5.69,
-    "gsm": 300,
+    "price": 5.85,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -849,8 +345,8 @@
     "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 3.87,
-    "gsm": 300,
+    "price": 3.85,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -858,8 +354,8 @@
     "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 3.58,
-    "gsm": 300,
+    "price": 3.45,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -867,8 +363,8 @@
     "category": "Duplex White",
     "size": "7×4×5",
     "variant": "Multi colour · Laminated",
-    "price": 9.51,
-    "gsm": 300,
+    "price": 10.1,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -876,8 +372,8 @@
     "category": "Duplex White",
     "size": "7×4×5",
     "variant": "Single colour · Laminated",
-    "price": 9.22,
-    "gsm": 300,
+    "price": 9.55,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -885,8 +381,8 @@
     "category": "Duplex White",
     "size": "7×4×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 5.42,
-    "gsm": 300,
+    "price": 5.3,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -894,8 +390,8 @@
     "category": "Duplex White",
     "size": "7×4×5",
     "variant": "Single colour · Unlaminated",
-    "price": 5.13,
-    "gsm": 300,
+    "price": 4.9,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -903,8 +399,8 @@
     "category": "Duplex White",
     "size": "7×7×5",
     "variant": "Multi colour · Laminated",
-    "price": 11.46,
-    "gsm": 300,
+    "price": 12.0,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -912,8 +408,8 @@
     "category": "Duplex White",
     "size": "7×7×5",
     "variant": "Single colour · Laminated",
-    "price": 11.17,
-    "gsm": 300,
+    "price": 11.4,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -921,8 +417,8 @@
     "category": "Duplex White",
     "size": "7×7×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 6.91,
-    "gsm": 300,
+    "price": 6.7,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -930,8 +426,8 @@
     "category": "Duplex White",
     "size": "7×7×5",
     "variant": "Single colour · Unlaminated",
-    "price": 6.62,
-    "gsm": 300,
+    "price": 6.25,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -939,8 +435,8 @@
     "category": "Duplex White",
     "size": "8×8×5",
     "variant": "Multi colour · Laminated",
-    "price": 14.59,
-    "gsm": 300,
+    "price": 15.25,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -948,8 +444,8 @@
     "category": "Duplex White",
     "size": "8×8×5",
     "variant": "Single colour · Laminated",
-    "price": 14.11,
-    "gsm": 300,
+    "price": 14.4,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -957,8 +453,8 @@
     "category": "Duplex White",
     "size": "8×8×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 8.68,
-    "gsm": 300,
+    "price": 8.35,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -966,8 +462,8 @@
     "category": "Duplex White",
     "size": "8×8×5",
     "variant": "Single colour · Unlaminated",
-    "price": 8.2,
-    "gsm": 300,
+    "price": 7.65,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -975,8 +471,8 @@
     "category": "Duplex White",
     "size": "10×10×5",
     "variant": "Multi colour · Laminated",
-    "price": 16.11,
-    "gsm": 300,
+    "price": 16.85,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -984,8 +480,8 @@
     "category": "Duplex White",
     "size": "10×10×5",
     "variant": "Single colour · Laminated",
-    "price": 15.45,
-    "gsm": 300,
+    "price": 15.7,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -993,8 +489,8 @@
     "category": "Duplex White",
     "size": "10×10×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 9.74,
-    "gsm": 300,
+    "price": 9.4,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1002,168 +498,627 @@
     "category": "Duplex White",
     "size": "10×10×5",
     "variant": "Single colour · Unlaminated",
-    "price": 9.08,
-    "gsm": 300,
+    "price": 8.45,
+    "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Multi colour · Laminated",
-    "price": 3.95,
-    "gsm": 220,
+    "price": 5.15,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Single colour · Laminated",
-    "price": 3.66,
-    "gsm": 220,
+    "price": 4.7,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 2.34,
-    "gsm": 220,
+    "price": 3.25,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "4×3×3",
     "variant": "Single colour · Unlaminated",
-    "price": 2.04,
-    "gsm": 220,
+    "price": 2.85,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 3.95,
-    "gsm": 220,
+    "price": 5.15,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Single colour · Laminated",
-    "price": 3.66,
-    "gsm": 220,
+    "price": 4.7,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 2.34,
-    "gsm": 220,
+    "price": 3.25,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "4×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 2.04,
-    "gsm": 220,
+    "price": 2.85,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 5.05,
-    "gsm": 220,
+    "price": 6.65,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Single colour · Laminated",
-    "price": 4.76,
-    "gsm": 220,
+    "price": 6.15,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "6×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 2.94,
-    "gsm": 220,
+    "price": 4.15,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
     "size": "6×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.64,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Multi colour · Laminated",
-    "price": 8.09,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Single colour · Laminated",
-    "price": 7.8,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 4.0,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
     "variant": "Single colour · Unlaminated",
     "price": 3.7,
-    "gsm": 220,
+    "gsm": 280,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Duplex Gray",
+    "category": "Duplex White",
+    "size": "7×4×5",
+    "variant": "Multi colour · Laminated",
+    "price": 10.55,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×4×5",
+    "variant": "Single colour · Laminated",
+    "price": 10.0,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×4×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 5.75,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×4×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 5.3,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
     "size": "7×7×5",
     "variant": "Multi colour · Laminated",
-    "price": 9.5,
+    "price": 12.65,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×7×5",
+    "variant": "Single colour · Laminated",
+    "price": 12.0,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×7×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 7.3,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×7×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 6.85,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "8×8×5",
+    "variant": "Multi colour · Laminated",
+    "price": 16.05,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "8×8×5",
+    "variant": "Single colour · Laminated",
+    "price": 15.2,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "8×8×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 9.15,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "8×8×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 8.45,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "10×10×5",
+    "variant": "Multi colour · Laminated",
+    "price": 17.75,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "10×10×5",
+    "variant": "Single colour · Laminated",
+    "price": 16.6,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "10×10×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 10.25,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "10×10×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 9.3,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "4×3×3",
+    "variant": "Multi colour · Laminated",
+    "price": 5.3,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "4×3×3",
+    "variant": "Single colour · Laminated",
+    "price": 4.85,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "4×3×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 3.4,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "4×3×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 3.0,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "4×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 5.3,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "4×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 4.85,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "4×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 3.4,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "4×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 3.0,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "6×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 6.8,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "6×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 6.35,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "6×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 4.3,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "6×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 3.9,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×4×5",
+    "variant": "Multi colour · Laminated",
+    "price": 10.85,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×4×5",
+    "variant": "Single colour · Laminated",
+    "price": 10.25,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×4×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 6.05,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×4×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 5.6,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×7×5",
+    "variant": "Multi colour · Laminated",
+    "price": 13.05,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×7×5",
+    "variant": "Single colour · Laminated",
+    "price": 12.45,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×7×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 7.7,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "7×7×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 7.2,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "8×8×5",
+    "variant": "Multi colour · Laminated",
+    "price": 16.6,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "8×8×5",
+    "variant": "Single colour · Laminated",
+    "price": 15.7,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "8×8×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 9.65,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "8×8×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 8.95,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "10×10×5",
+    "variant": "Multi colour · Laminated",
+    "price": 18.35,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "10×10×5",
+    "variant": "Single colour · Laminated",
+    "price": 17.2,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "10×10×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 10.85,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex White",
+    "size": "10×10×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 9.9,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Multi colour · Laminated",
+    "price": 4.5,
     "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
   {
     "category": "Duplex Gray",
-    "size": "7×7×5",
+    "size": "4×3×3",
     "variant": "Single colour · Laminated",
+    "price": 4.1,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 2.6,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 2.25,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 4.5,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 4.1,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 2.6,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 2.25,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 5.75,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 5.3,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 3.3,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 2.9,
+    "gsm": 220,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×4×5",
+    "variant": "Multi colour · Laminated",
     "price": 9.2,
     "gsm": 220,
     "quantity": 3000,
@@ -1171,217 +1126,10 @@
   },
   {
     "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 4.95,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 4.66,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Multi colour · Laminated",
-    "price": 12.06,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Single colour · Laminated",
-    "price": 11.58,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 6.15,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 5.67,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Multi colour · Laminated",
-    "price": 13.26,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Single colour · Laminated",
-    "price": 12.6,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 6.9,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 6.24,
-    "gsm": 220,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.12,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Single colour · Laminated",
-    "price": 3.83,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.51,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.21,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.12,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 3.83,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.51,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.21,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Multi colour · Laminated",
-    "price": 5.28,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 4.98,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 3.16,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.87,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Multi colour · Laminated",
-    "price": 8.43,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
     "size": "7×4×5",
     "variant": "Single colour · Laminated",
-    "price": 8.14,
-    "gsm": 250,
+    "price": 8.7,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1389,8 +1137,8 @@
     "category": "Duplex Gray",
     "size": "7×4×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 4.34,
-    "gsm": 250,
+    "price": 4.45,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1399,7 +1147,7 @@
     "size": "7×4×5",
     "variant": "Single colour · Unlaminated",
     "price": 4.05,
-    "gsm": 250,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1407,8 +1155,8 @@
     "category": "Duplex Gray",
     "size": "7×7×5",
     "variant": "Multi colour · Laminated",
-    "price": 9.97,
-    "gsm": 250,
+    "price": 10.8,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1416,8 +1164,8 @@
     "category": "Duplex Gray",
     "size": "7×7×5",
     "variant": "Single colour · Laminated",
-    "price": 9.68,
-    "gsm": 250,
+    "price": 10.25,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1425,260 +1173,8 @@
     "category": "Duplex Gray",
     "size": "7×7×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 5.43,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 5.13,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Multi colour · Laminated",
-    "price": 12.67,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Single colour · Laminated",
-    "price": 12.2,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 6.76,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 6.29,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Multi colour · Laminated",
-    "price": 13.95,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Single colour · Laminated",
-    "price": 13.29,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 7.59,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 6.93,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.29,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Single colour · Laminated",
-    "price": 3.99,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.67,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.38,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.29,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 3.99,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.67,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.38,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Multi colour · Laminated",
     "price": 5.5,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 5.21,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 3.39,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 3.1,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Multi colour · Laminated",
-    "price": 8.78,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Single colour · Laminated",
-    "price": 8.49,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 4.69,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 4.39,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Multi colour · Laminated",
-    "price": 10.45,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Single colour · Laminated",
-    "price": 10.16,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 5.9,
-    "gsm": 280,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1686,8 +1182,8 @@
     "category": "Duplex Gray",
     "size": "7×7×5",
     "variant": "Single colour · Unlaminated",
-    "price": 5.61,
-    "gsm": 280,
+    "price": 5.1,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1695,8 +1191,8 @@
     "category": "Duplex Gray",
     "size": "8×8×5",
     "variant": "Multi colour · Laminated",
-    "price": 13.29,
-    "gsm": 280,
+    "price": 13.75,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1704,8 +1200,8 @@
     "category": "Duplex Gray",
     "size": "8×8×5",
     "variant": "Single colour · Laminated",
-    "price": 12.81,
-    "gsm": 280,
+    "price": 12.9,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1713,8 +1209,8 @@
     "category": "Duplex Gray",
     "size": "8×8×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 7.38,
-    "gsm": 280,
+    "price": 6.85,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1722,260 +1218,8 @@
     "category": "Duplex Gray",
     "size": "8×8×5",
     "variant": "Single colour · Unlaminated",
-    "price": 6.9,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Multi colour · Laminated",
-    "price": 14.64,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Single colour · Laminated",
-    "price": 13.98,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 8.28,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "10×10×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 7.62,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.4,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Single colour · Laminated",
-    "price": 4.11,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.79,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×3×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.49,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Multi colour · Laminated",
-    "price": 4.4,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 4.11,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 2.79,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "4×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 2.49,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Multi colour · Laminated",
-    "price": 5.65,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Single colour · Laminated",
-    "price": 5.36,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Multi colour · Unlaminated",
-    "price": 3.54,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "6×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 3.25,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Multi colour · Laminated",
-    "price": 9.01,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Single colour · Laminated",
-    "price": 8.72,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 4.92,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×4×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 4.62,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Multi colour · Laminated",
-    "price": 10.77,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Single colour · Laminated",
-    "price": 10.47,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 6.22,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "7×7×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 5.93,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Multi colour · Laminated",
-    "price": 13.7,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Single colour · Laminated",
-    "price": 13.22,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 7.79,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Duplex Gray",
-    "size": "8×8×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 7.31,
-    "gsm": 300,
+    "price": 6.2,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1984,7 +1228,7 @@
     "size": "10×10×5",
     "variant": "Multi colour · Laminated",
     "price": 15.1,
-    "gsm": 300,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -1992,8 +1236,8 @@
     "category": "Duplex Gray",
     "size": "10×10×5",
     "variant": "Single colour · Laminated",
-    "price": 14.44,
-    "gsm": 300,
+    "price": 14.0,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -2001,8 +1245,8 @@
     "category": "Duplex Gray",
     "size": "10×10×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 8.74,
-    "gsm": 300,
+    "price": 7.7,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
@@ -2010,169 +1254,925 @@
     "category": "Duplex Gray",
     "size": "10×10×5",
     "variant": "Single colour · Unlaminated",
-    "price": 8.08,
-    "gsm": 300,
+    "price": 6.8,
+    "gsm": 220,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "4×3×3",
     "variant": "Multi colour · Laminated",
-    "price": 5.41,
+    "price": 4.7,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "4×3×3",
     "variant": "Single colour · Laminated",
-    "price": 5.11,
+    "price": 4.3,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "4×3×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 3.79,
+    "price": 2.8,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "4×3×3",
     "variant": "Single colour · Unlaminated",
-    "price": 3.5,
+    "price": 2.45,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "4×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 5.41,
+    "price": 4.7,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "4×4×3",
     "variant": "Single colour · Laminated",
-    "price": 5.11,
+    "price": 4.3,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "4×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 3.79,
+    "price": 2.8,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "4×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 3.5,
+    "price": 2.45,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "6×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 7.0,
+    "price": 6.0,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "6×4×3",
     "variant": "Single colour · Laminated",
-    "price": 6.71,
+    "price": 5.55,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "6×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 4.89,
+    "price": 3.55,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "6×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 4.59,
+    "price": 3.15,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "7×4×5",
     "variant": "Multi colour · Laminated",
-    "price": 11.07,
+    "price": 9.6,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "7×4×5",
     "variant": "Single colour · Laminated",
-    "price": 10.78,
+    "price": 9.05,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "7×4×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 6.98,
+    "price": 4.85,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "7×4×5",
     "variant": "Single colour · Unlaminated",
-    "price": 6.69,
+    "price": 4.45,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
-    "category": "Cyber XL",
+    "category": "Duplex Gray",
     "size": "7×7×5",
     "variant": "Multi colour · Laminated",
+    "price": 11.35,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Single colour · Laminated",
+    "price": 10.8,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 6.05,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 5.6,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Multi colour · Laminated",
+    "price": 14.4,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Single colour · Laminated",
     "price": 13.6,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
   },
   {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 7.55,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 6.85,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Multi colour · Laminated",
+    "price": 15.9,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Single colour · Laminated",
+    "price": 14.8,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 8.45,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 7.55,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Multi colour · Laminated",
+    "price": 4.9,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Single colour · Laminated",
+    "price": 4.45,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 3.0,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 2.6,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 4.9,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 4.45,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 3.0,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 2.6,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 6.25,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 5.8,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 3.8,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 3.4,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×4×5",
+    "variant": "Multi colour · Laminated",
+    "price": 10.0,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×4×5",
+    "variant": "Single colour · Laminated",
+    "price": 9.45,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×4×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 5.25,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×4×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 4.8,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Multi colour · Laminated",
+    "price": 11.9,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Single colour · Laminated",
+    "price": 11.3,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 6.6,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 6.1,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Multi colour · Laminated",
+    "price": 15.15,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Single colour · Laminated",
+    "price": 14.25,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 8.2,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 7.5,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Multi colour · Laminated",
+    "price": 16.65,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Single colour · Laminated",
+    "price": 15.55,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 9.2,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 8.3,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Multi colour · Laminated",
+    "price": 5.0,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Single colour · Laminated",
+    "price": 4.6,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 3.1,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×3×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 2.75,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 5.0,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 4.6,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 3.1,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "4×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 2.75,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 6.45,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 6.0,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 3.95,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "6×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 3.55,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×4×5",
+    "variant": "Multi colour · Laminated",
+    "price": 10.25,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×4×5",
+    "variant": "Single colour · Laminated",
+    "price": 9.7,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×4×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 5.5,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×4×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 5.05,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Multi colour · Laminated",
+    "price": 12.25,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Single colour · Laminated",
+    "price": 11.65,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 6.95,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "7×7×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 6.45,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Multi colour · Laminated",
+    "price": 15.6,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Single colour · Laminated",
+    "price": 14.7,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 8.7,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "8×8×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 7.95,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Multi colour · Laminated",
+    "price": 17.2,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Single colour · Laminated",
+    "price": 16.05,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 9.75,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Duplex Gray",
+    "size": "10×10×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 8.8,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "4×3×3",
+    "variant": "Multi colour · Laminated",
+    "price": 6.15,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "4×3×3",
+    "variant": "Single colour · Laminated",
+    "price": 5.7,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "4×3×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 4.25,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "4×3×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 3.9,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "4×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 6.15,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "4×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 5.7,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "4×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 4.25,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "4×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 3.9,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "6×4×3",
+    "variant": "Multi colour · Laminated",
+    "price": 8.0,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "6×4×3",
+    "variant": "Single colour · Laminated",
+    "price": 7.5,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "6×4×3",
+    "variant": "Multi colour · Unlaminated",
+    "price": 5.45,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "6×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 5.1,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×4×5",
+    "variant": "Multi colour · Laminated",
+    "price": 12.6,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×4×5",
+    "variant": "Single colour · Laminated",
+    "price": 12.0,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×4×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 7.8,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×4×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 7.45,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×7×5",
+    "variant": "Multi colour · Laminated",
+    "price": 15.5,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Single colour · Laminated",
-    "price": 13.31,
+    "price": 14.8,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
@@ -2181,7 +2181,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 9.06,
+    "price": 10.1,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
@@ -2190,7 +2190,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Single colour · Unlaminated",
-    "price": 8.76,
+    "price": 9.75,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
@@ -2199,7 +2199,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Multi colour · Laminated",
-    "price": 17.36,
+    "price": 19.75,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
@@ -2208,7 +2208,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Single colour · Laminated",
-    "price": 16.88,
+    "price": 18.8,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
@@ -2217,7 +2217,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 11.45,
+    "price": 12.75,
     "gsm": 250,
     "quantity": 3000,
     "moq": 3000
@@ -2225,42 +2225,6 @@
   {
     "category": "Cyber XL",
     "size": "8×8×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 10.97,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Multi colour · Laminated",
-    "price": 19.22,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Single colour · Laminated",
-    "price": 18.56,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 12.86,
-    "gsm": 250,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
     "variant": "Single colour · Unlaminated",
     "price": 12.2,
     "gsm": 250,
@@ -2269,9 +2233,45 @@
   },
   {
     "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Multi colour · Laminated",
+    "price": 21.85,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Single colour · Laminated",
+    "price": 20.65,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 14.3,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 13.6,
+    "gsm": 250,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Multi colour · Laminated",
-    "price": 5.73,
+    "price": 6.55,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2280,7 +2280,7 @@
     "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Single colour · Laminated",
-    "price": 5.44,
+    "price": 6.05,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2289,7 +2289,7 @@
     "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 4.12,
+    "price": 4.6,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2298,7 +2298,7 @@
     "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Single colour · Unlaminated",
-    "price": 3.82,
+    "price": 4.25,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2307,7 +2307,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 5.73,
+    "price": 6.55,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2316,7 +2316,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Single colour · Laminated",
-    "price": 5.44,
+    "price": 6.05,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2325,7 +2325,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 4.12,
+    "price": 4.6,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2334,7 +2334,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 3.82,
+    "price": 4.25,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2343,7 +2343,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 7.43,
+    "price": 8.45,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2352,7 +2352,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Single colour · Laminated",
-    "price": 7.14,
+    "price": 7.95,
     "gsm": 280,
     "quantity": 3000,
     "moq": 3000
@@ -2361,169 +2361,169 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 5.32,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "6×4×3",
-    "variant": "Single colour · Unlaminated",
-    "price": 5.03,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "7×4×5",
-    "variant": "Multi colour · Laminated",
-    "price": 11.73,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "7×4×5",
-    "variant": "Single colour · Laminated",
-    "price": 11.44,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "7×4×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 7.64,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "7×4×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 7.35,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "7×7×5",
-    "variant": "Multi colour · Laminated",
-    "price": 14.51,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "7×7×5",
-    "variant": "Single colour · Laminated",
-    "price": 14.22,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "7×7×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 9.97,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "7×7×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 9.67,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "8×8×5",
-    "variant": "Multi colour · Laminated",
-    "price": 18.54,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "8×8×5",
-    "variant": "Single colour · Laminated",
-    "price": 18.06,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "8×8×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 12.63,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "8×8×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 12.15,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Multi colour · Laminated",
-    "price": 20.55,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Single colour · Laminated",
-    "price": 19.89,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 14.18,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 13.52,
-    "gsm": 280,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "4×3×3",
-    "variant": "Multi colour · Laminated",
     "price": 5.95,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "6×4×3",
+    "variant": "Single colour · Unlaminated",
+    "price": 5.6,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×4×5",
+    "variant": "Multi colour · Laminated",
+    "price": 13.35,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×4×5",
+    "variant": "Single colour · Laminated",
+    "price": 12.75,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×4×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 8.5,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×4×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 8.2,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×7×5",
+    "variant": "Multi colour · Laminated",
+    "price": 16.5,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×7×5",
+    "variant": "Single colour · Laminated",
+    "price": 15.8,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×7×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 11.1,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "7×7×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 10.75,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "8×8×5",
+    "variant": "Multi colour · Laminated",
+    "price": 21.1,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "8×8×5",
+    "variant": "Single colour · Laminated",
+    "price": 20.1,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "8×8×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 14.05,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "8×8×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 13.5,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Multi colour · Laminated",
+    "price": 23.4,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Single colour · Laminated",
+    "price": 22.1,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 15.8,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 15.05,
+    "gsm": 280,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "4×3×3",
+    "variant": "Multi colour · Laminated",
+    "price": 6.8,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2532,7 +2532,7 @@
     "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Single colour · Laminated",
-    "price": 5.65,
+    "price": 6.3,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2541,7 +2541,7 @@
     "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 4.33,
+    "price": 4.85,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2550,7 +2550,7 @@
     "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Single colour · Unlaminated",
-    "price": 4.04,
+    "price": 4.5,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2559,7 +2559,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 5.95,
+    "price": 6.8,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2568,7 +2568,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Single colour · Laminated",
-    "price": 5.65,
+    "price": 6.3,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2577,7 +2577,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 4.33,
+    "price": 4.85,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2586,7 +2586,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 4.04,
+    "price": 4.5,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2595,7 +2595,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 7.72,
+    "price": 8.8,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2604,7 +2604,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Single colour · Laminated",
-    "price": 7.43,
+    "price": 8.3,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2613,7 +2613,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 5.61,
+    "price": 6.25,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2622,7 +2622,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 5.31,
+    "price": 5.9,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2631,7 +2631,7 @@
     "category": "Cyber XL",
     "size": "7×4×5",
     "variant": "Multi colour · Laminated",
-    "price": 12.17,
+    "price": 13.85,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2640,7 +2640,7 @@
     "category": "Cyber XL",
     "size": "7×4×5",
     "variant": "Single colour · Laminated",
-    "price": 11.88,
+    "price": 13.2,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2649,7 +2649,7 @@
     "category": "Cyber XL",
     "size": "7×4×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 8.08,
+    "price": 9.0,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2658,7 +2658,7 @@
     "category": "Cyber XL",
     "size": "7×4×5",
     "variant": "Single colour · Unlaminated",
-    "price": 7.79,
+    "price": 8.7,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2667,7 +2667,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Multi colour · Laminated",
-    "price": 15.12,
+    "price": 17.2,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2676,7 +2676,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Single colour · Laminated",
-    "price": 14.83,
+    "price": 16.5,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2685,7 +2685,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 10.57,
+    "price": 11.75,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2694,7 +2694,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Single colour · Unlaminated",
-    "price": 10.28,
+    "price": 11.45,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2703,7 +2703,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Multi colour · Laminated",
-    "price": 19.32,
+    "price": 22.0,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2712,7 +2712,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Single colour · Laminated",
-    "price": 18.84,
+    "price": 20.95,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2721,7 +2721,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 13.41,
+    "price": 14.9,
     "gsm": 300,
     "quantity": 3000,
     "moq": 3000
@@ -2729,42 +2729,6 @@
   {
     "category": "Cyber XL",
     "size": "8×8×5",
-    "variant": "Single colour · Unlaminated",
-    "price": 12.93,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Multi colour · Laminated",
-    "price": 21.43,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Single colour · Laminated",
-    "price": 20.77,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
-    "variant": "Multi colour · Unlaminated",
-    "price": 15.06,
-    "gsm": 300,
-    "quantity": 3000,
-    "moq": 3000
-  },
-  {
-    "category": "Cyber XL",
-    "size": "10×10×5",
     "variant": "Single colour · Unlaminated",
     "price": 14.4,
     "gsm": 300,
@@ -2773,9 +2737,45 @@
   },
   {
     "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Multi colour · Laminated",
+    "price": 24.4,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Single colour · Laminated",
+    "price": 23.1,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Multi colour · Unlaminated",
+    "price": 16.75,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
+    "size": "10×10×5",
+    "variant": "Single colour · Unlaminated",
+    "price": 16.0,
+    "gsm": 300,
+    "quantity": 3000,
+    "moq": 3000
+  },
+  {
+    "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Multi colour · Laminated",
-    "price": 6.48,
+    "price": 7.4,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2784,7 +2784,7 @@
     "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Single colour · Laminated",
-    "price": 6.19,
+    "price": 6.9,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2793,7 +2793,7 @@
     "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 4.87,
+    "price": 5.45,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2802,7 +2802,7 @@
     "category": "Cyber XL",
     "size": "4×3×3",
     "variant": "Single colour · Unlaminated",
-    "price": 4.58,
+    "price": 5.1,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2811,7 +2811,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 6.48,
+    "price": 7.4,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2820,7 +2820,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Single colour · Laminated",
-    "price": 6.19,
+    "price": 6.9,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2829,7 +2829,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 4.87,
+    "price": 5.45,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2838,7 +2838,7 @@
     "category": "Cyber XL",
     "size": "4×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 4.58,
+    "price": 5.1,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2847,7 +2847,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Multi colour · Laminated",
-    "price": 8.44,
+    "price": 9.6,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2856,7 +2856,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Single colour · Laminated",
-    "price": 8.15,
+    "price": 9.1,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2865,7 +2865,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Multi colour · Unlaminated",
-    "price": 6.33,
+    "price": 7.05,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2874,7 +2874,7 @@
     "category": "Cyber XL",
     "size": "6×4×3",
     "variant": "Single colour · Unlaminated",
-    "price": 6.04,
+    "price": 6.75,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2883,7 +2883,7 @@
     "category": "Cyber XL",
     "size": "7×4×5",
     "variant": "Multi colour · Laminated",
-    "price": 13.28,
+    "price": 15.1,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2892,7 +2892,7 @@
     "category": "Cyber XL",
     "size": "7×4×5",
     "variant": "Single colour · Laminated",
-    "price": 12.98,
+    "price": 14.45,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2901,7 +2901,7 @@
     "category": "Cyber XL",
     "size": "7×4×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 9.18,
+    "price": 10.2,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2910,7 +2910,7 @@
     "category": "Cyber XL",
     "size": "7×4×5",
     "variant": "Single colour · Unlaminated",
-    "price": 8.89,
+    "price": 9.9,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2919,7 +2919,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Multi colour · Laminated",
-    "price": 16.64,
+    "price": 18.95,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2928,7 +2928,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Single colour · Laminated",
-    "price": 16.35,
+    "price": 18.2,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2937,7 +2937,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 12.09,
+    "price": 13.45,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2946,7 +2946,7 @@
     "category": "Cyber XL",
     "size": "7×7×5",
     "variant": "Single colour · Unlaminated",
-    "price": 11.8,
+    "price": 13.15,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2955,7 +2955,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Multi colour · Laminated",
-    "price": 21.28,
+    "price": 24.2,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2964,7 +2964,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Single colour · Laminated",
-    "price": 20.8,
+    "price": 23.15,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2973,7 +2973,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 15.37,
+    "price": 17.1,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2982,7 +2982,7 @@
     "category": "Cyber XL",
     "size": "8×8×5",
     "variant": "Single colour · Unlaminated",
-    "price": 14.89,
+    "price": 16.55,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -2991,7 +2991,7 @@
     "category": "Cyber XL",
     "size": "10×10×5",
     "variant": "Multi colour · Laminated",
-    "price": 23.63,
+    "price": 26.9,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -3000,7 +3000,7 @@
     "category": "Cyber XL",
     "size": "10×10×5",
     "variant": "Single colour · Laminated",
-    "price": 22.97,
+    "price": 25.55,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -3009,7 +3009,7 @@
     "category": "Cyber XL",
     "size": "10×10×5",
     "variant": "Multi colour · Unlaminated",
-    "price": 17.27,
+    "price": 19.2,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -3018,7 +3018,7 @@
     "category": "Cyber XL",
     "size": "10×10×5",
     "variant": "Single colour · Unlaminated",
-    "price": 16.61,
+    "price": 18.5,
     "gsm": 350,
     "quantity": 3000,
     "moq": 3000
@@ -3027,7 +3027,7 @@
     "category": "Cake boxes",
     "size": "3×4",
     "variant": "Standard",
-    "price": 1.38,
+    "price": 1.5,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3036,7 +3036,7 @@
     "category": "Cake boxes",
     "size": "4×4",
     "variant": "Standard",
-    "price": 1.86,
+    "price": 2.05,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3045,7 +3045,7 @@
     "category": "Cake boxes",
     "size": "4×6",
     "variant": "Standard",
-    "price": 2.52,
+    "price": 2.75,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3054,7 +3054,7 @@
     "category": "Cake boxes",
     "size": "5×5",
     "variant": "Standard",
-    "price": 2.22,
+    "price": 2.45,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3063,7 +3063,7 @@
     "category": "Cake boxes",
     "size": "5×8",
     "variant": "Standard",
-    "price": 3,
+    "price": 3.3,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3072,7 +3072,7 @@
     "category": "Cake boxes",
     "size": "7×7×4",
     "variant": "Standard",
-    "price": 4.2,
+    "price": 4.6,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3081,7 +3081,7 @@
     "category": "Cake boxes",
     "size": "7×7×5",
     "variant": "Standard",
-    "price": 5.76,
+    "price": 6.3,
     "gsm": 350,
     "quantity": "",
     "moq": 3000
@@ -3090,7 +3090,7 @@
     "category": "Cake boxes",
     "size": "8×8×5",
     "variant": "Standard",
-    "price": 6.24,
+    "price": 6.8,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3099,7 +3099,7 @@
     "category": "Cake boxes",
     "size": "9×9×4",
     "variant": "Standard",
-    "price": 6,
+    "price": 6.55,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3108,7 +3108,7 @@
     "category": "Cake boxes",
     "size": "9×9×5",
     "variant": "Standard",
-    "price": 7.44,
+    "price": 8.1,
     "gsm": 350,
     "quantity": "",
     "moq": 3000
@@ -3117,7 +3117,7 @@
     "category": "Cake boxes",
     "size": "10×10×5",
     "variant": "Standard",
-    "price": 9,
+    "price": 9.8,
     "gsm": 350,
     "quantity": "",
     "moq": 3000
@@ -3126,7 +3126,7 @@
     "category": "Cake boxes",
     "size": "6×6×2",
     "variant": "Standard",
-    "price": 2.52,
+    "price": 2.75,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3135,7 +3135,7 @@
     "category": "Cake boxes",
     "size": "8×8×2",
     "variant": "Standard",
-    "price": 3.72,
+    "price": 4.05,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3144,7 +3144,7 @@
     "category": "Cake bases",
     "size": "7×7",
     "variant": "Square silver",
-    "price": 3.6,
+    "price": 4.0,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3162,7 +3162,7 @@
     "category": "Cake bases",
     "size": "7×7",
     "variant": "Gold MDF (Yellow)",
-    "price": 3.6,
+    "price": 4.1,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3171,7 +3171,7 @@
     "category": "Cake bases",
     "size": "8×8",
     "variant": "Square silver",
-    "price": 4.68,
+    "price": 5.2,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3189,7 +3189,7 @@
     "category": "Cake bases",
     "size": "8×8",
     "variant": "Gold MDF (Yellow)",
-    "price": 4.8,
+    "price": 5.5,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3198,7 +3198,7 @@
     "category": "Cake bases",
     "size": "9×9",
     "variant": "Square silver",
-    "price": 4.8,
+    "price": 5.35,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3216,7 +3216,7 @@
     "category": "Cake bases",
     "size": "9×9",
     "variant": "Gold MDF (Yellow)",
-    "price": 6.12,
+    "price": 7.0,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3225,7 +3225,7 @@
     "category": "Cake bases",
     "size": "10×10",
     "variant": "Square silver",
-    "price": 6.96,
+    "price": 7.75,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3243,7 +3243,7 @@
     "category": "Cake bases",
     "size": "10×10",
     "variant": "Gold MDF (Yellow)",
-    "price": 7.44,
+    "price": 8.5,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3252,7 +3252,7 @@
     "category": "Cake bases",
     "size": "12×12",
     "variant": "Square silver",
-    "price": 10.8,
+    "price": 12.0,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3261,7 +3261,7 @@
     "category": "Cake bases",
     "size": "12×12",
     "variant": "Gold MDF",
-    "price": 12,
+    "price": 13.65,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3270,7 +3270,7 @@
     "category": "Cake bases",
     "size": "12×12",
     "variant": "Gold MDF (Yellow)",
-    "price": 19.2,
+    "price": 21.85,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3279,7 +3279,7 @@
     "category": "Cake bases",
     "size": "14×14",
     "variant": "Square silver",
-    "price": 14.4,
+    "price": 16.0,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3288,7 +3288,7 @@
     "category": "Cake bases",
     "size": "14×14",
     "variant": "Gold MDF",
-    "price": 15.6,
+    "price": 17.75,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3297,7 +3297,7 @@
     "category": "Cake bases",
     "size": "14×14",
     "variant": "Gold MDF (Yellow)",
-    "price": 30,
+    "price": 34.1,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3306,7 +3306,7 @@
     "category": "Cake bases",
     "size": "16×16",
     "variant": "Square silver",
-    "price": 19.2,
+    "price": 21.35,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3315,7 +3315,7 @@
     "category": "Cake bases",
     "size": "16×16",
     "variant": "Gold MDF",
-    "price": 43.2,
+    "price": 49.1,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3333,7 +3333,7 @@
     "category": "Cake bases",
     "size": "20×20",
     "variant": "Square silver",
-    "price": 31.2,
+    "price": 34.7,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3342,7 +3342,7 @@
     "category": "Cake bases",
     "size": "20×20",
     "variant": "Gold MDF",
-    "price": 68.4,
+    "price": 77.75,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3360,7 +3360,7 @@
     "category": "Parcel boxes",
     "size": "Idly box",
     "variant": "MC laminated",
-    "price": 3,
+    "price": 3.35,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3369,7 +3369,7 @@
     "category": "Parcel boxes",
     "size": "Idly box",
     "variant": "Plain laminated",
-    "price": 2.52,
+    "price": 2.75,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3387,7 +3387,7 @@
     "category": "Parcel boxes",
     "size": "Wada box",
     "variant": "Plain laminated",
-    "price": 3.12,
+    "price": 3.4,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3396,7 +3396,7 @@
     "category": "Parcel boxes",
     "size": "Dosa box",
     "variant": "MC laminated",
-    "price": 4.2,
+    "price": 4.7,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3405,7 +3405,7 @@
     "category": "Parcel boxes",
     "size": "Dosa box",
     "variant": "Plain laminated",
-    "price": 3.72,
+    "price": 4.05,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3414,7 +3414,7 @@
     "category": "Sweet boxes",
     "size": "¼ kg",
     "variant": "Top bottom",
-    "price": 2.4,
+    "price": 2.7,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3423,7 +3423,7 @@
     "category": "Sweet boxes",
     "size": "¼ kg",
     "variant": "Single fold",
-    "price": 3.12,
+    "price": 3.5,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3432,7 +3432,7 @@
     "category": "Sweet boxes",
     "size": "½ kg",
     "variant": "Top bottom",
-    "price": 3.96,
+    "price": 4.4,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3441,7 +3441,7 @@
     "category": "Sweet boxes",
     "size": "½ kg",
     "variant": "Single fold",
-    "price": 5.16,
+    "price": 5.75,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3450,7 +3450,7 @@
     "category": "Sweet boxes",
     "size": "1 kg",
     "variant": "Top bottom",
-    "price": 5.4,
+    "price": 6.0,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3459,7 +3459,7 @@
     "category": "Sweet boxes",
     "size": "1 kg",
     "variant": "Single fold",
-    "price": 7.2,
+    "price": 8.0,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3468,7 +3468,7 @@
     "category": "Cake corrugation boxes",
     "size": "7×7×4",
     "variant": "Standard",
-    "price": 8.4,
+    "price": 9.35,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3477,7 +3477,7 @@
     "category": "Cake corrugation boxes",
     "size": "7×7×5",
     "variant": "Standard",
-    "price": 9.6,
+    "price": 10.7,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3486,7 +3486,7 @@
     "category": "Cake corrugation boxes",
     "size": "8×8×5",
     "variant": "Standard",
-    "price": 10.8,
+    "price": 12.0,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3495,7 +3495,7 @@
     "category": "Cake corrugation boxes",
     "size": "9×9×4",
     "variant": "Standard",
-    "price": 12,
+    "price": 13.35,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3504,7 +3504,7 @@
     "category": "Cake corrugation boxes",
     "size": "9×9×5",
     "variant": "Standard",
-    "price": 13.2,
+    "price": 14.7,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3513,7 +3513,7 @@
     "category": "Cake corrugation boxes",
     "size": "10×10×4",
     "variant": "Standard",
-    "price": 12.6,
+    "price": 14.0,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3522,7 +3522,7 @@
     "category": "Cake corrugation boxes",
     "size": "10×10×5",
     "variant": "Standard",
-    "price": 13.8,
+    "price": 15.35,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3531,7 +3531,7 @@
     "category": "Cake corrugation boxes",
     "size": "12×12×4",
     "variant": "Standard",
-    "price": 15,
+    "price": 16.7,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3540,7 +3540,7 @@
     "category": "Cake corrugation boxes",
     "size": "12×12×5",
     "variant": "Standard",
-    "price": 17.4,
+    "price": 19.35,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3549,7 +3549,7 @@
     "category": "Cake corrugation boxes",
     "size": "14×14×4",
     "variant": "Standard",
-    "price": 19.2,
+    "price": 21.35,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3558,7 +3558,7 @@
     "category": "Cake corrugation boxes",
     "size": "14×14×5",
     "variant": "Standard",
-    "price": 22.8,
+    "price": 25.35,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3567,7 +3567,7 @@
     "category": "Cake corrugation boxes",
     "size": "16×16×4",
     "variant": "Standard",
-    "price": 24,
+    "price": 26.7,
     "gsm": "",
     "quantity": "",
     "moq": 3000
@@ -3576,7 +3576,7 @@
     "category": "Cake corrugation boxes",
     "size": "20×20×4",
     "variant": "Standard",
-    "price": 39.6,
+    "price": 44.0,
     "gsm": "",
     "quantity": "",
     "moq": 3000
