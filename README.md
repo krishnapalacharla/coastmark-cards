@@ -7,7 +7,7 @@ Two separate pages in one GitHub repository and one Cloudflare Pages project.
 | Contact card | `/contact/` | Your production Pages domain + `/contact/` |
 | Rate card | `/rates/` | Your production Pages domain + `/rates/` |
 
-The site root opens the contact page. Each card links to the other. You can update the pages without changing the printed QR codes as long as the production domain and these routes stay the same.
+The site root opens the contact page. The contact page keeps its focus on contact details; the rate card remains available at its separate route. You can update the pages without changing the printed QR codes as long as the production domain and these routes stay the same.
 
 Production contact page: https://coastmark-cards.pages.dev/contact/
 
@@ -100,3 +100,8 @@ The vCard is available at `/contact/coastmark.vcf`. Mobile devices handle contac
 The header logo is centred. The location section uses the full circular Coastmark emblem from page 1 of the supplied logo PDF. Call, chat and email actions are aligned closer to their corresponding details. Both the standalone HTML and the hosted page include these changes.
 
 To update an existing checkout, copy the project contents over it, including the new `public/assets/coastmark-emblem.svg` and `print` folder, then commit and push the changes.
+
+
+## Contact layout update
+
+Contact actions use a flexible detail column with one consistently aligned action column. The location emblem keeps its square proportions and sits centred beside the address. The rate-card promotion has been removed from the contact page. Both permanent QR destinations are unchanged.
